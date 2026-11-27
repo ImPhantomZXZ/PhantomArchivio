@@ -11,7 +11,7 @@
     "minRam": "2G",
     "maxRam": "6G",
     "serverIp": "",
-    "modsUrl": "https://github.com/ImPhantomZXZ/PhantomArchivio/releases/download/test/mods.zip",
+    "modsUrl": "https://github.com/ImPhantomZXZ/PhantomArchivio/releases/download/BAST/bast.zip",
     "modsVersionUrl": "https://raw.githubusercontent.com/ImPhantomZXZ/PhantomArchivio/refs/heads/main/version%20C"
   },
   {

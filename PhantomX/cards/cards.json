@@ -2,31 +2,31 @@
   {
     "id": "card1",
     "title": "BAST",
-    "cardImage": "https://raw.githubusercontent.com/Phantomqwq/PhantomArchivio/refs/heads/main/PhantomX/cards/cardassets/Untitled.png",
-    "principalImage": "https://raw.githubusercontent.com/Phantomqwq/PhantomArchivio/refs/heads/main/PhantomX/cards/cardassets/2025-11-13_17.20.12.png",
-    "bannerImage": "https://raw.githubusercontent.com/Phantomqwq/PhantomArchivio/refs/heads/main/PhantomX/cards/cardassets/Untitled(1).png",
+    "cardImage": "https://raw.githubusercontent.com/ImPhantomZXZ/PhantomArchivio/refs/heads/main/PhantomX/cards/cardassets/Untitled.png",
+    "principalImage": "https://raw.githubusercontent.com/ImPhantomZXZ/PhantomArchivio/refs/heads/main/PhantomX/cards/cardassets/2025-11-13_17.20.12.png",
+    "bannerImage": "https://raw.githubusercontent.com/ImPhantomZXZ/PhantomArchivio/refs/heads/main/PhantomX/cards/cardassets/Untitled(1).png",
     "description": "Explora BAST: BLACKOUT, haz equipo explora farmea y completa misiones junto a tu equipo para avanzar en la historia!",
     "mcVersion": "1.20.1",
     "forgeVersion": "47.4.0",
     "minRam": "2G",
     "maxRam": "6G",
     "serverIp": "",
-    "modsUrl": "https://github.com/Phantomqwq/PhantomArchivio/releases/download/test/mods.zip",
-    "modsVersionUrl": "https://raw.githubusercontent.com/Phantomqwq/PhantomArchivio/refs/heads/main/version%20C"
+    "modsUrl": "https://github.com/ImPhantomZXZ/PhantomArchivio/releases/download/test/mods.zip",
+    "modsVersionUrl": "https://raw.githubusercontent.com/ImPhantomZXZ/PhantomArchivio/refs/heads/main/version%20C"
   },
   {
     "id": "card2",
     "title": "CacolandV",
-    "cardImage": "https://raw.githubusercontent.com/Phantomqwq/PhantomArchivio/refs/heads/main/PhantomX/cards/cardassets/2026-03-31_01.42.53.png",
-    "principalImage": "https://raw.githubusercontent.com/Phantomqwq/PhantomArchivio/refs/heads/main/PhantomX/cards/cardassets/2026-03-31_01.42.53.png",
-    "bannerImage": "https://raw.githubusercontent.com/Phantomqwq/PhantomArchivio/refs/heads/main/PhantomX/cards/cardassets/ed9710af6f61f9ae2ea103ac9d6d4c00.png",
+    "cardImage": "https://raw.githubusercontent.com/ImPhantomZXZ/PhantomArchivio/refs/heads/main/PhantomX/cards/cardassets/2026-03-31_01.42.53.png",
+    "principalImage": "https://raw.githubusercontent.com/ImPhantomZXZ/PhantomArchivio/refs/heads/main/PhantomX/cards/cardassets/2026-03-31_01.42.53.png",
+    "bannerImage": "https://raw.githubusercontent.com/ImPhantomZXZ/PhantomArchivio/refs/heads/main/PhantomX/cards/cardassets/ed9710af6f61f9ae2ea103ac9d6d4c00.png",
     "description": "Cacoland DEV BUILD",
     "mcVersion": "1.20.1",
     "forgeVersion": "47.4.0",
     "minRam": "2G",
     "maxRam": "6G",
     "serverIp": "",
-    "modsUrl": "https://github.com/Phantomqwq/PhantomArchivio/releases/download/Cacoland/mods.zip",
-    "modsVersionUrl": "https://raw.githubusercontent.com/Phantomqwq/PhantomArchivio/refs/heads/main/cacoland%20ver"
+    "modsUrl": "https://github.com/ImPhantomZXZ/PhantomArchivio/releases/download/Cacoland/mods.zip",
+    "modsVersionUrl": "https://raw.githubusercontent.com/ImPhantomZXZ/PhantomArchivio/refs/heads/main/cacoland%20ver"
   }
 ]

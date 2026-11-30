@@ -26,7 +26,7 @@
     "minRam": "2G",
     "maxRam": "6G",
     "serverIp": "",
-    "modsUrl": "https://github.com/ImPhantomZXZ/PhantomArchivio/releases/download/Cacoland/mods.zip",
+    "modsUrl": "https://github.com/ImPhantomZXZ/PhantomArchivio/releases/download/Cacoland/cacoland.zip",
     "modsVersionUrl": "https://raw.githubusercontent.com/ImPhantomZXZ/PhantomArchivio/refs/heads/main/cacoland%20ver"
   }
 ]
